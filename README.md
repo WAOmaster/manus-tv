@@ -2,9 +2,11 @@
 
 A fast, remote-friendly live-TV app for Android TV / Google TV. You add your own M3U playlist links; Manus TV turns them into a clean channel guide you can drive with a TV remote: search, favourites, "For You" rows, quality choices, subtitles (translated to English on the device), and a hidden-dead-channels option.
 
-[![Manus TV promo: watch the 60-second video](site/media/promo-loop.gif)](https://tv.appcloudpro.com/)
+[![Manus TV 3 running on Android TV: home screen, film page, subtitles, TV guide, channel numbers, Kids Mode, phone setup, series](site/media/manus-tv-3-loop.gif)](https://tv.appcloudpro.com/)
 
-**▶ [Watch the 60-second video](https://tv.appcloudpro.com/)** · **[Download the latest APK](https://github.com/WAOmaster/manus-tv/releases/latest)**
+*Real screen recordings of Manus TV 3 (in testing), with a demo catalogue of Blender open movies (CC BY).*
+
+**▶ [Watch the Manus TV 3 film](https://tv.appcloudpro.com/)** · **[Download the latest APK](https://github.com/WAOmaster/manus-tv/releases/latest)**
 
 ## Install on your TV
 1. On your Android TV / Google TV, install the free **Downloader** app from Google Play.
@@ -16,6 +18,10 @@ A fast, remote-friendly live-TV app for Android TV / Google TV. You add your own
 - You are responsible for the playlists you add. Only add playlists you have the right to use.
 - No accounts, no ads, no analytics of our own. Your playlist links stay on your TV. (Google ML Kit, used for subtitle translation, sends anonymous diagnostics to Google; see the privacy policy.)
 - Website: https://tv.appcloudpro.com/ · [Privacy policy](https://tv.appcloudpro.com/privacy.html) · [Support](https://tv.appcloudpro.com/support.html)
+
+## Coming soon: Manus TV 3
+Rebuilt for the big screen and being tested on real TVs now. Short clips from the real app:
+[home screen](https://tv.appcloudpro.com/media/3/clips/home.mp4) · [film page](https://tv.appcloudpro.com/media/3/clips/detail.mp4) · [subtitles](https://tv.appcloudpro.com/media/3/clips/subs.mp4) · [TV guide](https://tv.appcloudpro.com/media/3/clips/guide.mp4) · [channel numbers](https://tv.appcloudpro.com/media/3/clips/zap.mp4) · [Kids Mode](https://tv.appcloudpro.com/media/3/clips/kids.mp4) · [Kids PIN](https://tv.appcloudpro.com/media/3/clips/pin.mp4) · [phone setup](https://tv.appcloudpro.com/media/3/clips/phone.mp4) · [series](https://tv.appcloudpro.com/media/3/clips/series.mp4)
 
 ## New in 2.3
 
